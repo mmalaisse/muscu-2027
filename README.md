@@ -26,7 +26,7 @@ python outils/essai-page.py f.mjpeg squat 5         # la vraie page du coach ave
 ```
 Après un ajout de fichier dans `js/` ou un changement de `vendor/`, mets à jour la liste ou la version dans `sw.js`.
 
-Les tests du coach utilisent un corps en 3D, pas de vraies personnes. Six exercices ne sont pas suivis à la caméra (mouvement trop petit ou trop caché) : l'appli le dit.
+Les tests du coach utilisent un corps en 3D, pas de vraies personnes. Sur des angles jamais utilisés pour les réglages (`outils/filmer-neuf.py`, un film par exercice), il compte juste 87 exercices sur 92. Les ratés : développé décliné à la barre, développé épaules aux haltères, hip thrust, élévation latérale à la poulie, leg curl couché. `outils/fautes.py` ajoute une faute au geste et vérifie que le coach la dit. Six exercices ne sont pas suivis à la caméra (mouvement trop petit ou trop caché) : l'appli le dit.
 
 ## Licences
 three.js (MIT), MediaPipe Pose (Apache 2.0), Archivo (OFL 1.1). Voir `vendor/LICENCES.md`.
