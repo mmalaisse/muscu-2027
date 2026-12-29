@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#dfe7ea}canvas{display:block}</style><canvas id=c></canvas>
+<script type=module>
+import { Scene3D } from '../js/scene.js';
+const s = window.S3 = new Scene3D(document.getElementById('c'), { garder: true, ratio: 1 }); await s.init();
+window.photo = (ex, u, w, h, vue = 'muscles', az, el) => { if (s.W !== w || s.H !== h) { s.taille(w, h); s.W = w; s.H = h; } s.vue = vue; s.mesh.visible = vue !== 'baton'; s.baton.visible = vue === 'baton'; s.setExercice(ex); if (az != null) { s.az = az; s.el = el ?? 8; } s.a(u); s.dessine(); return s.r.domElement.toDataURL('image/webp', 0.9); };
+window.pret = 1;
+</script>

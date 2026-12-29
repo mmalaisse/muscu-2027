@@ -1,0 +1,101 @@
+dc-barre|Développé couché à la barre|pec|pec-haut,delt-av,triceps|poly|barre|pousser
+dc-halteres|Développé couché aux haltères|pec|pec-haut,delt-av,triceps|poly|halteres|pousser
+di-barre|Développé incliné à la barre|pec-haut|pec,delt-av,triceps|poly|barre|pousser
+di-halteres|Développé incliné aux haltères|pec-haut|pec,delt-av,triceps|poly|halteres|pousser
+di-smith|Développé incliné guidé|pec-haut|pec,delt-av,triceps|poly|machine|pousser
+dd-barre|Développé décliné à la barre|pec|triceps,delt-av|poly|barre|pousser
+dc-machine|Développé machine assis|pec|delt-av,triceps|poly|machine|pousser
+pompes|Pompes|pec|delt-av,triceps,abdos|poly|corps|pousser
+dips-pecs|Dips penché en avant|pec|triceps,delt-av|poly|corps|pousser
+ecarte-halteres|Écarté couché aux haltères|pec|pec-haut,delt-av|iso|halteres|ecarter
+ecarte-incline|Écarté incliné aux haltères|pec-haut|pec,delt-av|iso|halteres|ecarter
+ecarte-poulie|Écarté aux poulies|pec|pec-haut,delt-av|iso|poulie|ecarter
+ecarte-poulie-basse|Écarté aux poulies, de bas en haut|pec-haut|pec,delt-av|iso|poulie|ecarter
+ecarte-poulie-haute|Écarté aux poulies, de haut en bas|pec|triceps|iso|poulie|ecarter
+pec-deck|Pec deck|pec|pec-haut,delt-av|iso|machine|ecarter
+pull-over|Pull-over à l'haltère|dorsal,pec|triceps|iso|halteres|tirer-bas
+tractions|Tractions, mains vers l'avant|dorsal|dos,biceps,avbras|poly|corps|tirer-bas
+tractions-sup|Tractions, mains vers soi|dorsal,biceps|dos,avbras|poly|corps|tirer-bas
+tirage-large|Tirage vertical large|dorsal|dos,biceps,delt-ar|poly|poulie|tirer-bas
+tirage-serre|Tirage vertical serré|dorsal|dos,biceps|poly|poulie|tirer-bas
+tirage-sup|Tirage vertical, mains vers soi|dorsal,biceps|dos|poly|poulie|tirer-bas
+tirage-bras-tendus|Tirage bras tendus à la poulie|dorsal|triceps,delt-ar|iso|poulie|tirer-bas
+row-barre|Rowing barre penché|dos,dorsal|biceps,delt-ar,lomb|poly|barre|tirer-vers
+row-haltere|Rowing un bras à l'haltère|dorsal,dos|biceps,delt-ar|poly|halteres|tirer-vers
+row-tbar|Rowing barre en T|dos,dorsal|biceps,delt-ar,lomb|poly|barre|tirer-vers
+row-poulie|Tirage horizontal à la poulie|dos,dorsal|biceps,delt-ar|poly|poulie|tirer-vers
+row-machine|Rowing machine, buste appuyé|dos,dorsal|biceps,delt-ar|poly|machine|tirer-vers
+row-incline|Rowing aux haltères, buste sur le banc|dos|dorsal,delt-ar,biceps|poly|halteres|tirer-vers
+row-un-bras-poulie|Tirage un bras à la poulie|dorsal|dos,biceps|poly|poulie|tirer-vers
+sdt|Soulevé de terre|fessier,lomb,ischio|quadri,dos,trap,avbras|poly|barre|charniere
+sdt-sumo|Soulevé de terre sumo|fessier,quadri|adduct,ischio,lomb,trap|poly|barre|charniere
+lombaires|Extension du dos au banc|lomb|fessier,ischio|iso|corps|charniere
+shrug-halteres|Haussements d'épaules aux haltères|trap|avbras|iso|halteres|hausser
+shrug-barre|Haussements d'épaules à la barre|trap|avbras|iso|barre|hausser
+face-pull|Tirage vers le visage|delt-ar|dos,trap|iso|poulie|tirer-vers
+dm-barre|Développé militaire debout|delt-av,delt|triceps,pec-haut,abdos|poly|barre|pousser-haut
+de-halteres|Développé épaules aux haltères, assis|delt-av,delt|triceps|poly|halteres|pousser-haut
+arnold|Développé Arnold|delt-av,delt|triceps|poly|halteres|pousser-haut
+de-machine|Développé épaules à la machine|delt-av,delt|triceps|poly|machine|pousser-haut
+lat-halteres|Élévations latérales aux haltères|delt|trap,delt-av|iso|halteres|lever
+lat-poulie|Élévation latérale à la poulie|delt|trap|iso|poulie|lever
+lat-machine|Élévations latérales à la machine|delt|trap|iso|machine|lever
+front-halteres|Élévations frontales aux haltères|delt-av|pec-haut,delt|iso|halteres|lever
+oiseau|Oiseau penché aux haltères|delt-ar|dos,trap|iso|halteres|ecarter-arriere
+oiseau-machine|Pec deck inversé|delt-ar|dos,trap|iso|machine|ecarter-arriere
+oiseau-poulie|Oiseau aux poulies croisées|delt-ar|dos,trap|iso|poulie|ecarter-arriere
+row-menton|Tirage menton à la barre|delt,trap|biceps,delt-av|poly|barre|lever
+curl-barre|Curl à la barre|biceps|avbras|iso|barre|plier-bras
+curl-halteres|Curl alterné aux haltères|biceps|avbras|iso|halteres|plier-bras
+curl-marteau|Curl marteau|avbras,biceps||iso|halteres|plier-bras
+curl-incline|Curl incliné|biceps|avbras|iso|halteres|plier-bras
+curl-pupitre|Curl au pupitre|biceps|avbras|iso|barre|plier-bras
+curl-poulie|Curl à la poulie basse|biceps|avbras|iso|poulie|plier-bras
+curl-concentre|Curl concentré|biceps|avbras|iso|halteres|plier-bras
+curl-araignee|Curl araignée|biceps|avbras|iso|halteres|plier-bras
+curl-inverse|Curl inversé à la barre|avbras|biceps|iso|barre|plier-bras
+curl-corde|Curl marteau à la corde|biceps,avbras||iso|poulie|plier-bras
+tri-barre|Extension à la poulie, barre|triceps||iso|poulie|tendre-bras
+tri-corde|Extension à la poulie, corde|triceps||iso|poulie|tendre-bras
+tri-nuque-corde|Extension au-dessus de la tête à la corde|triceps||iso|poulie|tendre-bras
+tri-nuque-haltere|Extension nuque à l'haltère|triceps||iso|halteres|tendre-bras
+barre-front|Barre au front|triceps||iso|barre|tendre-bras
+dc-serre|Développé couché serré|triceps|pec,delt-av|poly|barre|pousser
+dips-triceps|Dips buste droit|triceps|pec,delt-av|poly|corps|pousser
+kickback|Kickback à l'haltère|triceps|delt-ar|iso|halteres|tendre-bras
+dips-banc|Dips entre deux bancs|triceps|pec,delt-av|poly|corps|pousser
+squat|Squat à la barre|quadri,fessier|adduct,lomb,ischio|poly|barre|squat
+squat-avant|Squat barre devant|quadri|fessier,adduct,abdos|poly|barre|squat
+hack-squat|Hack squat|quadri|fessier,adduct|poly|machine|squat
+presse|Presse à cuisses|quadri,fessier|adduct,ischio|poly|machine|squat
+gobelet|Squat gobelet|quadri,fessier|adduct,abdos|poly|halteres|squat
+squat-smith|Squat guidé|quadri,fessier|adduct|poly|machine|squat
+fentes|Fentes aux haltères|quadri,fessier|ischio,adduct,moyfess|poly|halteres|fente
+bulgare|Fente bulgare|quadri,fessier|ischio,moyfess,adduct|poly|halteres|fente
+step-up|Montée sur banc|quadri,fessier|moyfess,ischio|poly|halteres|fente
+leg-extension|Leg extension|quadri||iso|machine|tendre-jambe
+leg-curl-assis|Leg curl assis|ischio|mollet|iso|machine|plier-jambe
+leg-curl-couche|Leg curl couché|ischio|mollet|iso|machine|plier-jambe
+sdt-roumain|Soulevé de terre roumain|ischio,fessier|lomb,avbras|poly|barre|charniere
+sdt-roumain-halteres|Soulevé roumain aux haltères|ischio,fessier|lomb,avbras|poly|halteres|charniere
+good-morning|Good morning|ischio,lomb|fessier|poly|barre|charniere
+hip-thrust|Hip thrust|fessier|ischio,quadri|poly|barre|pont
+fessier-poulie|Extension de hanche à la poulie|fessier|ischio|iso|poulie|hanche
+abduction|Machine à écarter les cuisses|moyfess|fessier|iso|machine|hanche
+adduction|Machine à serrer les cuisses|adduct||iso|machine|hanche
+abduction-poulie|Écart de jambe à la poulie|moyfess|fessier|iso|poulie|hanche
+mollets-debout|Mollets debout à la machine|mollet||iso|machine|mollet
+mollets-assis|Mollets assis|mollet||iso|machine|mollet
+mollets-presse|Mollets à la presse|mollet||iso|machine|mollet
+swing|Swing à la kettlebell|fessier,ischio|lomb,abdos,delt-av|poly|halteres|charniere
+crunch|Crunch au sol|abdos|obliques|iso|corps|enrouler
+crunch-poulie|Crunch à la poulie|abdos|obliques|iso|poulie|enrouler
+releve-jambes|Relevé de jambes suspendu|abdos|obliques,avbras|iso|corps|enrouler
+releve-genoux|Relevé de genoux à la chaise romaine|abdos|obliques|iso|corps|enrouler
+planche|Planche|abdos|obliques,delt-av,fessier|iso|corps|gainage
+planche-cote|Planche sur le côté|obliques|abdos,moyfess|iso|corps|gainage
+russian-twist|Rotation assise avec un poids|obliques|abdos|iso|halteres|tourner
+roue|Roue abdominale|abdos|dorsal,obliques|iso|corps|enrouler
+rotation-poulie|Rotation du buste à la poulie|obliques|abdos|iso|poulie|tourner
+poignets|Flexion des poignets|avbras||iso|halteres|plier-bras
+fermier|Marche du fermier|avbras,trap|abdos,moyfess|poly|halteres|porter

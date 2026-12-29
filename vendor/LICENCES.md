@@ -1,0 +1,3 @@
+- `three.min.js` : three.js, licence MIT, https://github.com/mrdoob/three.js (sous-ensemble compilé)
+- `pose/` : MediaPipe Pose 0.5 (Google), licence Apache 2.0, https://github.com/google-ai-edge/mediapipe
+- `../fonts/archivo.woff2` : Archivo (Omnibus-Type), licence SIL OFL 1.1, voir `../fonts/LICENCE-archivo.txt`

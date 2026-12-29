@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#888}canvas{display:block}</style><canvas id=c width=640 height=480></canvas><canvas id=o width=640 height=480></canvas>
+<script src="../vendor/pose/pose.js"></script>
+<script type=module>
+import { Scene3D } from '../js/scene.js'; import { EXO } from '../js/exercices.js'; import { poser } from '../js/rig.js'; import { poseA } from '../js/temps.js';
+const s = window.S3 = new Scene3D(document.getElementById('c'), { garder: true, ratio: 1, peau: '#c98f6b' }); await s.init(); s.taille(640, 480);
+const o = document.getElementById('o').getContext('2d'); let der;
+const P = window.P = new Pose({ locateFile: f => '../vendor/pose/' + f }); P.setOptions({ modelComplexity: 1, smoothLandmarks: true, minDetectionConfidence: 0.5, minTrackingConfidence: 0.5 }); P.onResults(r => { der = r; });
+await P.initialize(); window.EXO = EXO;
+const vet = (heat) => { };
+window.image = async (id, u, az, el, garde) => { const ex = EXO[id]; s.vue = 'silhouette'; if (s.cur !== id + az) { s.setExercice(ex); s.cur = id + az; } s.az = az; s.el = el; s.zoom = 1.25; s.a(u); s.dessine(); o.fillStyle = '#7f8c86'; o.fillRect(0, 0, 640, 480); o.drawImage(s.r.domElement, 0, 0, 640, 480); const t = performance.now(); if (!garde) P.reset(); der = null; await P.send({ image: o.canvas }); const dt = performance.now() - t; return { dt, im: der && der.poseLandmarks, monde: der && der.poseWorldLandmarks }; };
+window.dessine = im => { if (!im) return; for (const p of im) { o.fillStyle = p.visibility > 0.5 ? '#0f0' : '#f80'; o.fillRect(p.x * 640 - 2, p.y * 480 - 2, 5, 5); } return o.canvas.toDataURL('image/webp'); };
+window.pret = 1;
+</script>

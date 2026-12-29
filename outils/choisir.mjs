@@ -1,0 +1,12 @@
+// À partir des films de contrôle : pour chaque exercice, quelle vue et quelle mesure suivent le mieux le geste.
+import { readFileSync, readdirSync } from 'node:fs'; import { mesurer, lire, estPaire } from '../js/coach/mesures.js';
+const dir = process.argv[2], F = {}; for (const f of readdirSync(dir)) if (/^f\d\.json$/.test(f)) Object.assign(F, JSON.parse(readFileSync(dir + '/' + f)));
+export const cadre = l => ({ im: l.map(p => [p[0], p[1], p[2]]), monde: l.map(p => [p[3], p[4], p[5]]), ratio: 4 / 3 });
+const M = ['coude', 'epaule', 'bras', 'hanche', 'genou', 'cheville', 'buste', 'cuisse', 'haussement', 'ecartMains', 'ecartGenoux', 'enroule', 'tourne', 'talon']; const MIN = { haussement: 6, ecartMains: 30, ecartGenoux: 25, enroule: 20, tourne: 30, talon: 12, cheville: 14 };
+export function noter(id) {
+  const res = []; for (const [az, l] of Object.entries(F[id])) { const ok = l.filter(x => x[1]), det = ok.length / l.length; if (det < 0.6) { res.push({ az: +az, det, note: 0 }); continue; } const ms = ok.map(([u, p]) => [u, mesurer(cadre(p))]);
+    for (const m of M) for (const mode of [2, 3]) for (const c of estPaire(m) ? ['', 'L', 'R'] : ['']) { const x = ms.map(([u, q]) => [u, lire(q, m, mode, c)]), v = x.map(a => a[1].v), u = x.map(a => a[0]), vu = x.reduce((a, b) => a + Math.min(1, b[1].vu), 0) / x.length; const mu = u.reduce((a, b) => a + b) / u.length, mv = v.reduce((a, b) => a + b) / v.length; let suv = 0, su = 0, sv = 0; u.forEach((q, i) => { suv += (q - mu) * (v[i] - mv); su += (q - mu) ** 2; sv += (v[i] - mv) ** 2; }); const cor = suv / Math.sqrt(su * sv || 1), pente = suv / su, a0 = mv - pente * mu, a1 = a0 + pente, reste = Math.sqrt(Math.max(0, sv / u.length * (1 - cor * cor))), plage = Math.abs(pente); if (plage < (MIN[m] || 22)) continue; const snr = plage / (reste + 3); res.push({ az: +az, m, mode, c, det, cor: +cor.toFixed(2), a0: Math.round(a0), a1: Math.round(a1), vu: +vu.toFixed(2), note: +(Math.abs(cor) * det * Math.min(1, vu / 0.8) * Math.min(1, snr / 7) * (Math.min(1, plage / 45) * 0.3 + 0.7)).toFixed(3) }); } }
+  return res.sort((a, b) => b.note - a.note);
+}
+if (process.argv[1].endsWith('choisir.mjs') && process.argv[3]) { const ids = process.argv[3] === 'tous' ? Object.keys(F) : process.argv[3].split(','); for (const id of ids) { const r = noter(id), vu = new Set(), l = []; for (const x of r) { const k = x.az; if (vu.has(k)) continue; vu.add(k); l.push(x.note ? `${x.az}°:${x.m}${x.c}${x.mode} ${x.a0}→${x.a1} ${x.note}` : `${x.az}°:—`); } console.log(id.padEnd(20), l.join(' | ')); } }
+export { F };

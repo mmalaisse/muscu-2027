@@ -1,0 +1,4 @@
+// Dicter au lieu d'écrire, quand le navigateur sait le faire.
+const R = window.SpeechRecognition || window.webkitSpeechRecognition;
+export const bouton = () => R ? '<button type="button" class="micro" aria-label="Dicter"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></svg></button>' : '';
+export function brancher(form) { const b = form.querySelector('.micro'), i = form.querySelector('input'); if (!b) return; let r; b.onclick = () => { if (r) { r.stop(); return; } r = new R(); r.lang = 'fr-FR'; r.interimResults = true; b.classList.add('on'); r.onresult = v => { i.value = [...v.results].map(x => x[0].transcript).join(''); if (v.results[v.results.length - 1].isFinal) form.requestSubmit(); }; r.onend = r.onerror = () => { b.classList.remove('on'); r = null; }; r.start(); }; }

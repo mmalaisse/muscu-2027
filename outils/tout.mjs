@@ -1,0 +1,5 @@
+import { GESTES } from '../js/mouvements.js'; import { LISTE } from '../data/liste.js'; import { poser } from '../js/rig.js'; import { poseA } from '../js/temps.js'; import { writeFileSync } from 'node:fs';
+const v = [], us = (process.argv[3] || '0,1').split(',').map(Number), f = (process.argv[4] || '').split(',').filter(Boolean);
+for (const l of LISTE) { const g = GESTES[l.id]; if (!g) { console.log('MANQUE', l.id); continue; } if (f.length && !f.includes(l.id)) continue; for (const u of us) v.push([l.id + ' ' + u, { ...l, ...g }, u, process.argv[5] || 'muscles', null, null]); let b = 0; for (let u = 0; u <= 1; u += 0.1) { const r = poser(poseA(g, u)); b = Math.max(b, r.trop); const sol = Math.min(...Object.entries(r.pts).filter(([n]) => !n.startsWith('prise')).map(([, p]) => p.y)); if (sol < -0.015) { console.log(l.id, u.toFixed(1), 'sous le sol', sol.toFixed(3)); break; } } if (b > 0.015) console.log(l.id, 'trop loin', (b * 100).toFixed(1), 'cm'); }
+for (const k of Object.keys(GESTES)) if (!LISTE.find(l => l.id === k)) console.log('EN TROP', k);
+writeFileSync(process.argv[2], JSON.stringify(v)); console.log(v.length, 'vues');
